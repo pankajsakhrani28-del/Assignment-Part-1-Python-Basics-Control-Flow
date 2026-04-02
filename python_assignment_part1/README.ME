@@ -1,0 +1,206 @@
+#  Student Grade Tracker 
+
+##  Overview
+
+The **Student Grade Tracker** is a command-line Python project designed
+ to manage student data, clean raw inputs, analyze marks, and generate
+  meaningful reports. It demonstrates core Python concepts such as loops,
+   conditionals, string manipulation, and data structures.
+
+
+
+##  Features
+
+###  Task 1 — Data Parsing & Profile Cleaning
+
+* Cleans messy student data:
+
+  * Removes extra spaces from names
+  * Converts names to Title Case
+  * Converts roll numbers to integers
+  * Parses marks from string to list
+* Validates student names (alphabet-only check)
+* Displays formatted student profile cards
+
+---
+
+###  Task 2 — Marks Analysis
+
+* Assigns grades based on marks:
+
+  * A+ (90–100), A (80–89), B (70–79), C (60–69), F (<60)
+* Calculates:
+
+  * Total marks
+  * Average marks
+  * Highest & lowest scoring subjects
+* Interactive system:
+
+  * Add new subjects using a `while` loop
+  * Handles invalid inputs safely
+  * Updates average dynamically
+
+---
+
+###  Task 3 — Class Performance Summary
+
+* Computes average marks for each student
+* Determines Pass/Fail status
+* Displays a formatted class report
+* Provides:
+
+  * Total number of passed & failed students
+  * Class topper
+  * Overall class average
+
+---
+
+###  Task 4 — String Manipulation Utility
+
+* Cleans and formats essay text
+* Converts to Title Case
+* Counts keyword occurrences
+* Replaces words with formatted output
+* Splits essay into sentences
+* Displays numbered sentences
+
+---
+
+##  Technologies Used
+
+* Python 3
+* Core Concepts:
+
+  * Lists, Tuples, Dictionaries
+  * Loops (`for`, `while`)
+  * Conditional Statements
+  * String Methods
+  * Input Handling
+
+---
+
+##  How to Run
+
+1. Make sure Python is installed on your system.
+2. Save the code in a file, e.g., `student_tracker.py`
+3. Run the script:
+
+```bash
+python student_tracker.py
+```
+
+---
+
+##  Example Output
+
+Task 1 — Data Parsing & Profile Cleaning
+Ayesha Sharma → ✓ Valid name
+================================
+Student : Ayesha Sharma
+Roll No : 101
+Marks   : [88, 72, 95, 60, 78]
+================================
+
+Rohit Verma → ✓ Valid name
+================================
+Student : Rohit Verma
+Roll No : 102
+Marks   : [55, 68, 49, 72, 61]
+================================
+
+Priya Nair → ✓ Valid name
+================================
+Student : Priya Nair
+Roll No : 103
+Marks   : [91, 85, 88, 94, 79]
+================================
+
+Karan Mehta → ✓ Valid name
+================================
+Student : Karan Mehta
+Roll No : 104
+Marks   : [40, 55, 38, 62, 50]
+================================
+
+Sneha Pillai → ✓ Valid name
+================================
+Student : Sneha Pillai
+Roll No : 105
+Marks   : [75, 80, 70, 68, 85]
+================================
+
+Special Output for Roll 103:
+UPPERCASE : PRIYA NAIR
+lowercase : priya nair
+## Task 2 — Marks Analysis
+Grade Report for Ayesha Sharma
+----------------------------------------
+Math       : 88 → A
+Physics    : 72 → B
+CS         : 95 → A+
+English    : 60 → C
+Chemistry  : 78 → B
+
+Total Marks: 393
+Average Marks: 78.6
+Highest Scoring Subject: CS (95)
+Lowest Scoring Subject: English (60)
+
+Summary After Adding Subjects
+----------------------------------------
+New Subjects Added: 2
+Updated Average: 80.14
+##Task 3 — Class Performance Summary
+Name              | Average | Status
+----------------------------------------
+Ayesha Sharma     |  78.60  | Pass
+Rohit Verma       |  61.00  | Pass
+Priya Nair        |  87.40  | Pass
+Karan Mehta       |  49.00  | Fail
+Sneha Pillai      |  75.60  | Pass
+
+Summary
+----------------------------------------
+Passed Students : 4
+Failed Students : 1
+Class Topper    : Priya Nair (87.40)
+Class Average   : 70.32
+##Task 4 — String Manipulation Utility
+1. Clean Essay:
+python is a versatile language. it supports object oriented, functional, and procedural programming. python is widely used in data science and machine learning.
+
+2. Title Case:
+Python Is A Versatile Language. It Supports Object Oriented, Functional, And Procedural Programming. Python Is Widely Used In Data Science And Machine Learning.
+
+3. Count of 'python': 2
+
+4. Replaced Text:
+Python 🐍 is a versatile language. it supports object oriented, functional, and procedural programming. Python 🐍 is widely used in data science and machine learning.
+
+5. Sentences List:
+['python is a versatile language', 'it supports object oriented, functional, and procedural programming', 'python is widely used in data science and machine learning.']
+
+6. Numbered Sentences:
+1. python is a versatile language.
+2. it supports object oriented, functional, and procedural programming.
+3. python is widely used in data science and machine learning.
+
+
+## Learning Outcomes
+
+By completing this project, you will:
+
+* Understand real-world data cleaning techniques
+* Practice working with loops and conditionals
+* Learn to validate and process user input
+* Build structured and readable CLI programs
+
+---
+
+## Future Improvements
+
+* Add file storage (CSV/JSON)
+* Build a menu-driven CLI interface
+* Add subject-wise analytics
+* Create a GUI version using Tkinter or web app using Flask
+
